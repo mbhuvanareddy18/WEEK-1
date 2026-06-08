@@ -15,7 +15,9 @@ Contact Form
 JavaScript Form Validation
 Mobile-Friendly Design
 Flexbox-Based Layout
-🛠️ Technologies Used
+
+**🛠️ Technologies Used
+**
 HTML5
 CSS3
 JavaScript
